@@ -1,0 +1,2 @@
+- Minimum cost of keeping the cities connected is 373
+- Algorithm used is Kruskal because it efficiently finds MST from edge lists.

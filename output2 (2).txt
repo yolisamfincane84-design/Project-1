@@ -1,0 +1,2 @@
+- Minimum cost of keeping the cities connected after the road network is repaired is 308
+- Algorithm used is Prim’s because it grows the MST efficiently using adjacency lists.
